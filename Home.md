@@ -4,7 +4,6 @@
 
 
 ### Proyecto Agenda de Citas
-Espacio donde se encuentran varios proyectos que visualizan las diversas opciones de conexión a Bases de datos vía JDBC.
 
 
 | Requerimientos | Versión |
@@ -12,15 +11,3 @@ Espacio donde se encuentran varios proyectos que visualizan las diversas opcione
 | JDK |1.8 o superior|
 
 
-_________________________________________________________________________________________________________________________________________________________
-
-* ¿Quién ejecutaría? Una persona vinculada a la empresa, la cual se encarga de hacer el formulario de datos.
-* ¿Qué quiero que haga? Tomar datos del paciente e ingresarlos al sistema dándole una disponibilidad de cita a la cual asistir para tener la consulta con el médico. Para cuando el médico lo requiera poder ingresar información sobre su historia clínica.
-* ¿Qué quiero obtener? Registro en Base de datos. Cambio en pantalla, cambio de estado de la aplicación. 
-* ¿Con qué datos quiero que trabaje la acción que defino? Datos básicos del paciente. Únicamente los solicitados, nada de información adicional obsoleta. Se dará prioridad a pacientes cuya condición sea (Oncológico, adulto mayor, obstétrico, pediátrico).
-_________________________________________________________________________________________________________________________________________________________
-
-* ¿Quién ejecutaría? Empleado encargado de asignar la cita.
-* ¿Qué quiero que haga? Registrar los datos personales de un paciente.
-* ¿Qué quiero obtener? Que la información sea almacenada para que cuando el médico lo requiera pueda buscar al paciente mediante el ID y editar/actualizar la historia clínica del paciente.
-* ¿Con qué datos quiero que trabaje la acción que defino? número de documento (id), nombres completos, número teléfono de contacto, correo electrónico, fecha nacimiento.
