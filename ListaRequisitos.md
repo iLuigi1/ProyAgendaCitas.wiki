@@ -1,5 +1,6 @@
 REQUISITOS:
 
+#### FASE DE ANALISIS
 * [Listado de Requisitos](Lista_requisitos)
 
 1. El funcionario de la entidad toma los datos del paciente (número de documento (id), nombres completos, número teléfono de contacto, correo electrónico, fecha nacimiento).
