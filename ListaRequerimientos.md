@@ -1,4 +1,4 @@
-Requerimientos:
+REQUERIMIENTOS:
 
 * [Listado de Requerimientos](Lista_requerimientos)
 
