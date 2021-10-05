@@ -1,4 +1,9 @@
-### Agendar una cita de medicina general/Odontología
+| Código | Nombre | Prioridad | 
+|------------------------|-------------------------------------|--------------------------------|
+| CU01 | Asignación de Cita | Alta |
+
+
+### Agendar una cita de Medicina General/Odontología
 ## Identificación
 
 | Campo| Información|
