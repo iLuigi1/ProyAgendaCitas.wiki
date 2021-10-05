@@ -1,4 +1,4 @@
 | Código | Nombre | Prioridad | 
 |------------------------|-------------------------------------|--------------------------------|
-| *[CU01](Lista_CasosDeUso) | Asignación de Cita | Alta |
+| *[CU01](CU01) | Asignación de Cita | Alta |
 
