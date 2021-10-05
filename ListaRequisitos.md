@@ -1,7 +1,5 @@
 REQUISITOS:
 
-* [Listado de Requisitos](Lista_requisitos)
-
 | Código| Descripción |
 |-------------------------|--------------------------------|
 | RQ01| El funcionario de la entidad toma los datos del paciente (número de documento (id), nombres completos, número teléfono de contacto, correo electrónico, fecha nacimiento).
