@@ -1,7 +1,5 @@
 REQUERIMIENTOS:
 
-* [Listado de Requerimientos](Lista_requerimientos)
-
 | Código| Descripción |
 |-------------------------|--------------------------------|
 | RQ01| Un empleado designado dentro de la aplicación registrará la información del paciente con los datos (número de documento (id), nombres completos, número teléfono de contacto, correo electrónico, fecha nacimiento) para la asignación de una cita médica podría ser de (Medicina general / Odontología), que serán almacenados para poder ser consultados por el médico y este pueda editar/actualizar la información de la historia clínica.       
