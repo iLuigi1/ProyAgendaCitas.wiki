@@ -1,5 +1,4 @@
-#### Proyecto Agenda de Citas
-
+Proyecto Agenda de Citas
 
 | Descripción | Usuario Funcional | Desarrollador | 
 |------------------------|-------------------------------------|--------------------------------|
