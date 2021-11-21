@@ -9,7 +9,6 @@ Análisis
 Diseño
 * [Modelo de concepto](ModeloConcepto)
 * [Diagrama de clases](DiagramaClases)
-* [Plan de pruebas](PlanPruebas)
 * [Modelo de persistencia](ModeloPersistencia)
 * [Mapa de navegación](ModeloNavegacion)
 
