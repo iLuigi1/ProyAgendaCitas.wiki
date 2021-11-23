@@ -2,7 +2,11 @@ Se utilizó el mecanismo aprendido durante la asignatura, la utilización de pru
 
 Se creo en la aplicación un paquete llamado "pruebas" el cual contiene la clase "Paciente Test".
 
-Teniendo la siguiente vista previa:
+Teniendo lo presente que se utilizando las librerías:
+
+![pruebas6](https://user-images.githubusercontent.com/60725270/143145974-f9333083-009b-44da-825a-b326d26a3f24.jpg)
+
+Teniendo la siguiente vista previa de las pruebas:
 
 ![pruebas1](https://user-images.githubusercontent.com/60725270/143145338-2598fc48-c69c-4638-bd0c-2a6e13fbaca3.jpg)
 ![pruebas2](https://user-images.githubusercontent.com/60725270/143145371-325f4d08-a692-48dd-963b-b2d34fce4ca7.jpg)
