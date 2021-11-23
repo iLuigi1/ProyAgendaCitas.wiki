@@ -2,7 +2,7 @@ Se utilizó el mecanismo aprendido durante la asignatura, la utilización de pru
 
 Se creo en la aplicación un paquete llamado "pruebas" el cual contiene la clase "Paciente Test".
 
-Teniendo lo presente que se utilizando las librerías:
+Teniendo lo presente que se utilizaron las librerías:
 
 ![pruebas6](https://user-images.githubusercontent.com/60725270/143145974-f9333083-009b-44da-825a-b326d26a3f24.jpg)
 
