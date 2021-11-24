@@ -15,7 +15,6 @@ Diseño
 Construcción
 * [Url entrega](UrlEntrega)
 * [Resultado de ejecución de pruebas](ResultadoPruebas)
-* [Url ajustes pruebas](UrlAjustes)
 
 Implementación
 
